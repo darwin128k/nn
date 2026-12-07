@@ -1,0 +1,4 @@
+[submodule "lib/lh"]
+	path = lib/lh
+	url = https://github.com/darwin128k/lh
+	branch = 0.5.0
